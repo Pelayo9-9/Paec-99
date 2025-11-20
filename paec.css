@@ -1,0 +1,68 @@
+body {
+    font-family: Arial;
+    background: #e9f5ff;
+    margin: 0; padding: 0; 
+}
+         
+header { 
+    background: #1b73ba; 
+    color: black; 
+    text-align: center; 
+    padding: 20px; 
+} 
+
+.header {
+    background-image: url(fondobot2.jpeg);
+    background-position: center top;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    min-height: 50vh;
+}
+              
+section { 
+    width: 90%; 
+    max-width: 900px;
+    background: white; 
+    margin: 20px auto; 
+    padding: 20px; 
+    border-radius: 8px; 
+    box-shadow: 0px 0px 8px 
+    rgba(0,0,0,0.15); 
+} 
+               
+h2 { 
+    color: #1b73ba; } 
+                
+.img-container { 
+    text-align: center; 
+} 
+                    
+.img-container { 
+    max-width: 100%; 
+    margin-top: 10px; 
+    border-radius: 5px; 
+} 
+                    
+footer { 
+    text-align: center; 
+    background: #1b73ba; 
+    color: white;
+    padding: 15px;
+    margin-top: 30px; 
+} 
+                          
+.flex-img {
+    display: flex; 
+    justify-content: space-between; 
+    flex-wrap: wrap; 
+    margin-top: 20px; 
+} 
+                             
+.flex-img img { 
+    width: 32%; 
+    margin-bottom: 10px; 
+    border-radius: 5px;
+} 
+                                
